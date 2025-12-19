@@ -1,0 +1,36 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# Local vector db storage
+backend/chroma_data/
+chroma_data/
+
+# Node / Next
+node_modules/
+.next/
+out/
+
+# Env files
+frontend/.env.local
+frontend/.env.*
+backend/.env
+backend/.env.*
+
+# Build artifacts
+dist/
+build/

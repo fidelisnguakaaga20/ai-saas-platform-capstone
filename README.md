@@ -5,7 +5,7 @@ This project runs **fully locally** (no paid APIs, no cloud required) and is dem
 ---
 
 ## Demo (Public)
-- 🎥 ** code: https://github.com/fidelisnguakaaga20/ai-saas-platform-local
+- 🎥 ** code: https://github.com/fidelisnguakaaga20/ai-saas-platform-capstone
 
 - 🎥 **Loom:** https://www.loom.com/share/d87162195b774dbda47fd3f09f1c3b75?from_recorder=1&focus_title=1  
 - 🎥 **YouTube (Unlisted):** https://youtu.be/wNZ4honPCjM
